@@ -1,0 +1,11 @@
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/bin/Debug/net10.0/PrimesAmount.deps.json
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/bin/Debug/net10.0/PrimesAmount.dll
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/bin/Debug/net10.0/PrimesAmount.pdb
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/PrimesAmount.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/PrimesAmount.AssemblyInfoInputs.cache
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/PrimesAmount.AssemblyInfo.cs
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/PrimesAmount.csproj.CoreCompileInputs.cache
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/PrimesAmount.dll
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/refint/PrimesAmount.dll
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/PrimesAmount.pdb
+/Users/pavellyamin/Downloads/attahments/PrimesAmount/obj/Debug/net10.0/ref/PrimesAmount.dll

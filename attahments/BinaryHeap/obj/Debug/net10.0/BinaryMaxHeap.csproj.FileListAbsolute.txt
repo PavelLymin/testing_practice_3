@@ -1,0 +1,11 @@
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/bin/Debug/net10.0/BinaryMaxHeap.deps.json
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/bin/Debug/net10.0/BinaryMaxHeap.dll
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/bin/Debug/net10.0/BinaryMaxHeap.pdb
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/BinaryMaxHeap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/BinaryMaxHeap.AssemblyInfoInputs.cache
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/BinaryMaxHeap.AssemblyInfo.cs
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/BinaryMaxHeap.csproj.CoreCompileInputs.cache
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/BinaryMaxHeap.dll
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/refint/BinaryMaxHeap.dll
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/BinaryMaxHeap.pdb
+/Users/pavellyamin/Downloads/attahments/BinaryHeap/obj/Debug/net10.0/ref/BinaryMaxHeap.dll

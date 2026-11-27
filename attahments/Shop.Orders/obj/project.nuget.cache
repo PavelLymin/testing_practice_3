@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "fL55PD+DGIY=",
+  "success": true,
+  "projectFilePath": "/Users/pavellyamin/Downloads/attahments/Shop.Orders/Shop.Orders.csproj",
+  "expectedPackageFiles": [
+    "/Users/pavellyamin/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.14/microsoft.extensions.dependencyinjection.abstractions.10.0.14.nupkg.sha512",
+    "/Users/pavellyamin/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.14/microsoft.extensions.logging.abstractions.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

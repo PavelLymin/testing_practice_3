@@ -1,0 +1,12 @@
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/bin/Debug/net10.0/Shop.Orders.deps.json
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/bin/Debug/net10.0/Shop.Orders.dll
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/bin/Debug/net10.0/Shop.Orders.pdb
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/Shop.Orders.csproj.AssemblyReference.cache
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/Shop.Orders.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/Shop.Orders.AssemblyInfoInputs.cache
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/Shop.Orders.AssemblyInfo.cs
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/Shop.Orders.csproj.CoreCompileInputs.cache
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/Shop.Orders.dll
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/refint/Shop.Orders.dll
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/Shop.Orders.pdb
+/Users/pavellyamin/Downloads/attahments/Shop.Orders/obj/Debug/net10.0/ref/Shop.Orders.dll
